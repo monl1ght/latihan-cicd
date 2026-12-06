@@ -7,7 +7,7 @@ on:
 
 jobs:
   web-deploy:
-    name: Upload File via FTPS
+    name: Upload File via FTP
     runs-on: ubuntu-latest
     steps:
       - name: Ambil kode terbaru
@@ -19,4 +19,6 @@ jobs:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftp
+          security: loose
           server-dir: ./
