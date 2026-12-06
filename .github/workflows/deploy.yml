@@ -21,4 +21,9 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftp
           security: loose
+          max-connections: 1
           server-dir: ./
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.github/**
